@@ -1,0 +1,29 @@
+db-1  | 
+db-1  | PostgreSQL Database directory appears to contain a database; Skipping initialization
+db-1  | 
+db-1  | 2026-12-16 08:06:43.888 UTC [1] LOG:  starting PostgreSQL 16.16 (Debian 16.16-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+db-1  | 2026-12-16 08:06:43.889 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+db-1  | 2026-12-16 08:06:43.889 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+db-1  | 2026-12-16 08:06:43.903 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+db-1  | 2026-12-16 08:06:43.920 UTC [29] LOG:  database system was shut down at 2026-12-16 08:06:18 UTC
+db-1  | 2026-12-16 08:06:43.932 UTC [1] LOG:  database system is ready to accept connections
+api-1  | info: Microsoft.Hosting.Lifetime[14]
+api-1  |       Now listening on: http://[::]:8080
+api-1  | info: Microsoft.Hosting.Lifetime[0]
+api-1  |       Application started. Press Ctrl+C to shut down.
+api-1  | info: Microsoft.Hosting.Lifetime[0]
+api-1  |       Hosting environment: Production
+api-1  | info: Microsoft.Hosting.Lifetime[0]
+api-1  |       Content root path: /app
+api-1  | info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+api-1  |       Request starting HTTP/1.1 GET http://127.0.0.1:8080/appointments - - -
+api-1  | info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+api-1  |       Executing endpoint 'HTTP: GET /appointments'
+api-1  | info: Microsoft.AspNetCore.Http.Result.OkObjectResult[1]
+api-1  |       Setting HTTP status code 200.
+api-1  | info: Microsoft.AspNetCore.Http.Result.OkObjectResult[3]
+api-1  |       Writing value of type 'List`1' as Json.
+api-1  | info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+api-1  |       Executed endpoint 'HTTP: GET /appointments'
+api-1  | info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+api-1  |       Request finished HTTP/1.1 GET http://127.0.0.1:8080/appointments - 200 - application/json;+charset=utf-8 139.6445ms
